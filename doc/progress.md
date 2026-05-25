@@ -56,7 +56,8 @@ This file tracks actual implementation progress. The original PRD remains the so
 - [x] Phase 50: Admin upload controls added for service featured images, blog cover images, testimonial images, and site logo paths.
 - [x] Phase 51: Final local launch checks completed with lint and production build passing.
 - [x] Phase 52: Live Supabase verification passes for public reads, protected private tables, public storage bucket reads, and anon upload buckets.
+- [x] Phase 53: Netlify deployment configuration added with Next.js build settings, Node version, skew protection, security headers, cache headers, and deployment docs.
 
 ## Remaining / External
 
-- [ ] Deployment setup and production verification.
+- [ ] Netlify deployment setup and production verification.

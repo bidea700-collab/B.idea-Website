@@ -56,10 +56,15 @@ Use this checklist before production launch and after every major content or Sup
 - [ ] GA4/Meta scripts load only when IDs are configured.
 - [ ] CTA, form submission, contact link, service view, blog view, and portfolio view events fire.
 
-## Deployment
+## Netlify Deployment
 
 - [ ] `npm run lint` passes.
 - [ ] `npm run build` passes.
+- [ ] Repository is imported into Netlify.
+- [ ] Build command is `npm run build`.
+- [ ] Publish directory is `.next`.
+- [ ] Netlify environment variables match `.env.example`.
+- [ ] `NETLIFY_NEXT_SKEW_PROTECTION=true` is set.
 - [ ] Production domain loads over HTTPS.
 - [ ] Custom domain redirects are correct.
 - [ ] Google Search Console is connected and sitemap submitted.

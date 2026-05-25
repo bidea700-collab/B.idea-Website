@@ -57,16 +57,31 @@ Admin login is available at:
 
 The signed-in user must have a matching active row in `profiles` with role `admin` or `editor`.
 
-## Deployment
+## Netlify Deployment
 
-Recommended target: Vercel.
+Recommended target: Netlify.
 
-1. Set the same environment variables in the hosting dashboard.
-2. Set `NEXT_PUBLIC_SITE_URL` to the production domain, for example `https://example.com`.
-3. Run `npm run build` locally before deploying.
-4. After deploy, verify `/`, `/contact`, `/portfolio`, `/b-admin/login`, `/sitemap.xml`, and `/robots.txt`.
+This repo includes `netlify.toml` with the required Next.js build settings:
 
-`vercel.json` includes baseline security headers and long-lived caching for static icon/image assets.
+```toml
+[build]
+  command = "npm run build"
+  publish = ".next"
+```
+
+Netlify supports modern Next.js through its OpenNext adapter, so no pinned `@netlify/plugin-nextjs` dependency is required.
+
+In Netlify:
+
+1. Import the GitHub repository.
+2. Confirm build command is `npm run build`.
+3. Confirm publish directory is `.next`.
+4. Add the environment variables from `.env.example`.
+5. Set `NEXT_PUBLIC_SITE_URL` to the production domain.
+6. Keep `NETLIFY_NEXT_SKEW_PROTECTION=true`.
+7. Deploy, then verify `/`, `/contact`, `/portfolio`, `/b-admin/login`, `/sitemap.xml`, and `/robots.txt`.
+
+`netlify.toml` also includes baseline security headers and long-lived caching for static icon/image assets.
 
 ## Progress Tracker
 
